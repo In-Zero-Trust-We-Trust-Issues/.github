@@ -1,28 +1,29 @@
 # 🛡️ In Zero Trust We Trust Issues
 
-Kelompok tugas DevSecOps - Pak Eko Sakti. 
-Kami penganut prinsip **Zero Trust**: Jangan percaya siapa pun, termasuk kode teman sendiri.
+**DevSecOps Project Group — Pak Eko Sakti's Class.** We live by the **Zero Trust** principle: Trust no one, especially not your teammate's code.
+
+> *"Never trust the user, never trust the code, and honestly, we don't even trust ourselves."*
 
 ---
 
-### 🚀 Projects
-* **CaseOJS Patching:** Beresin celah keamanan di repo [3k0sakti/devsecops](https://github.com/3k0sakti/devsecops).
-* **Secure File Sharing:** Bikin web buat bagi-bagi file yang (insya Allah) nggak bocor.
+### 🚀 Our Projects
+* **CaseOJS Patching:** Securing and fixing vulnerabilities in the [3k0sakti/devsecops](https://github.com/3k0sakti/devsecops) repository.
+* **Secure File Sharing:** Building a web application for sharing files that (hopefully) won't leak. Amen.
 
 ---
 
-### 👥 Anggota Tim (The Paranoid Squad)
-* **[Nama 1]** - Tukang Jagain Login
-* **[Nama 2]** - Spesialis Enkripsi File
-* **[Nama 3]** - Pawang Pipeline & Docker
-* **[Nama 4]** - Pemburu Bug / Tukang Cari Masalah
+### 👥 The Paranoid Squad
+* **[Name 1]**
+* **[Name 2]**
+* **[Name 3]**
+* **[Name 4]**
 
 ---
 
 ### 🛠️ Tech Stack & Rules
-* **Rule #1:** Verifikasi dulu, baru percaya.
-* **Rule #2:** Kalau error, tanya Jipiti.
-* **Rule #3:** Jangan lupa `git pull` sebelum nangis.
+* **Rule #1:** Verify everything, trust nothing.
+* **Rule #2:** If it errors out, ask GPT.
+* **Rule #3:** `git pull` before you start crying.
 
 ---
-*Dibuat dengan kopi dan rasa cemas akan nilai.*
+*Built with coffee, anxiety, and a prayer for a good grade.*
